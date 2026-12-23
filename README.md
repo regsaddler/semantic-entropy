@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/readme-header.svg" alt="SAMPLE. COMPARE. QUESTION. Answer stability is a signal. It is not truth." width="100%">
+  <img src="assets/readme-header.svg" alt="Sample answers. Question stability. Answer stability is a signal, not truth." width="100%">
 </p>
 
 # semantic-entropy
