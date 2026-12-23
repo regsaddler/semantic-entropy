@@ -58,7 +58,9 @@ Start a local OpenAI-compatible server that provides `/v1/models`,
 embedding model. The script selects the embedder from model IDs containing
 `nomic` or `embedding`; check that your server exposes an appropriate ID.
 Use `--model` to choose the chat model explicitly if needed.
-Set `SE_ENDPOINT` to the server's `/v1` base URL.
+Set `SE_ENDPOINT` to the server's direct HTTP(S) `/v1` base URL without
+credentials, a query or a fragment. Redirects are not followed. Each JSON
+response is limited to 8 MiB; use a smaller batch if necessary.
 
 ```bash
 export SE_ENDPOINT="http://127.0.0.1:1234/v1"
